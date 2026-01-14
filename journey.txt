@@ -1,2 +1,5 @@
 This is my learning journey.
 Day 4 : Started Git.
+
+Day 5: Connected Git with GitHub.
+Feeling more confident.
